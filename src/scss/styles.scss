@@ -1,0 +1,702 @@
+@import "bootstrap/scss/bootstrap";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1c65e0, #0b37a8, #0a5ce0);
+    color: white;
+}
+
+.header{
+    width: 100%;
+    height: 90px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(0,0,0,0.25);
+}
+
+.logo-marca{
+    display: flex;
+    margin: 10px;
+    width: 260px;
+    height: auto;
+    
+}
+
+.menu{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.menu p{
+    margin: 0;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.banner-principal{
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+    overflow: hidden;
+    background: #ffdf00;
+}
+
+.banner{
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    display: block;
+}
+
+.patrocinadores{
+    position: absolute;
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-50%);
+    z-index: 4;
+    width: 80%;
+    max-width: 950px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+
+.contagem{
+    background: linear-gradient(180deg, #009739, #00752f);
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.contagem h1{
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.subtitulo-contagem{
+    color: rgba(255,255,255,.9);
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.contador-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.contagem .card{
+    width: 220px;
+    height: 180px;
+    border: none;
+    border-radius: 24px;
+    background: white;
+    color: #111;
+    box-shadow: 0 12px 30px rgba(0,0,0,.20);
+}
+
+.contagem .card-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.contagem .card h1{
+    font-size: 60px;
+    font-weight: 900;
+    color: #0038a8;
+    margin-bottom: 5px;
+}
+
+.contagem .card p{
+    font-size: 18px;
+    font-weight: 700;
+    color: #009739;
+    margin: 0;
+}
+
+.proximos-jogos{
+    background: #ffdf00;
+    text-align: center;
+    padding: 40px 20px 70px;
+}
+
+.proximos-jogos h1{
+    color: white;
+    background: #0b4bc4;
+    padding: 18px;
+    margin: -40px -20px 40px;
+}
+
+.jogos-container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card-jogo{
+    width: 360px;
+    min-height: 270px;
+    color: #111;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.card-jogo .card-header{
+    background: #f5f5f5;
+    color: #111;
+    font-weight: 800;
+    text-align: left;
+}
+
+.card-jogo .card-body{
+    background: white;
+    text-align: left;
+    padding: 22px;
+}
+
+.card-jogo .btn{
+    margin-top: 10px;
+}
+
+.grupos-da-copa{
+    background: linear-gradient(180deg, #083f97, #4986ef);
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.grupos-da-copa h1{
+    color: #fff;
+    font-size: 48px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 70px;
+    letter-spacing: 2px;
+}
+
+.grupos-container{
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 280px));
+    justify-content: center;
+    gap: 35px;
+}
+
+.grupo-card{
+    width: 280px;
+    background: #162544;
+    border-radius: 20px;
+    padding: 20px;
+    border: 2px solid rgba(255,255,255,0.08);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.grupo-card h2{
+    background: linear-gradient(90deg,#00b96b,#00d97e);
+    color: #fff;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.grupo-card ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.grupo-card li{
+    background: #ffffff;
+    color: #111;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+    min-height: 55px;
+
+    transition: .3s;
+}
+
+.grupo-card li:hover{
+    transform: translateX(5px);
+    background: #f4f7ff;
+}
+
+.grupo-card li img{
+    width: 28px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.2);
+}
+
+.grupo-card li span{
+    text-align: center;
+}
+
+.selecao{
+    background: linear-gradient(180deg, #ffdf00, #f7c600);
+    padding: 90px 40px;
+    text-align: center;
+}
+
+.selecao h1{
+    color: #0038a8;
+    font-size: 46px;
+    font-weight: 900;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+}
+
+.jogadores-container{
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 35px 30px;
+    justify-items: center;
+}
+
+.jogador-card{
+    width: 190px;
+    background: #ffffff;
+    border: 4px solid #009739;
+    border-radius: 28px;
+    padding: 18px 14px 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+    text-align: center;
+}
+
+.jogador-card img{
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ffdf00;
+    background: #e5e5e5;
+    margin-bottom: 16px;
+}
+
+.jogador-card h3{
+    color: #0038a8;
+    font-size: 17px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.jogador-card p{
+    color: #009739;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0;
+}
+.grupos-da-copa{
+    background: linear-gradient(
+        135deg,
+        #021b47 0%,
+        #083f97 35%,
+        #1f5fd3 70%,
+        #4d8cff 100%
+    );
+    
+    padding: 100px 80px;
+    text-align: center;
+}
+
+.grupos-da-copa h1{
+    color: #fff;
+    font-size: 48px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 10px rgba(0,0,0,.3);
+}
+
+.grupos-container{
+    max-width: 1600px;
+    margin: 0 auto;
+    
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+    gap: 24px;
+
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.grupo-card{
+    background: linear-gradient(
+        180deg,
+        #1b2f57 0%,
+        #142340 100%
+    );
+
+    border-radius: 18px;
+    padding: 18px;
+
+    border: 1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.25),
+        inset 0 1px 0 rgba(255,255,255,.08);
+
+    transition: .3s;
+}
+
+.grupo-card:hover{
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.35),
+        0 0 20px rgba(77,140,255,.25);
+}
+
+.grupo-card h2{
+    background: linear-gradient(
+        90deg,
+        #00b96b,
+        #00d97e,
+        #00f090
+    );
+
+    color: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.grupo-card ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.grupo-card li{
+    background: rgba(255,255,255,.95);
+
+    color: #111;
+
+    padding: 11px;
+    margin-bottom: 8px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    min-height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.grupo-card li:last-child{
+    margin-bottom: 0;
+}
+
+// RESPONSAVIDADE GERAL
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+// RESPONSAVIDADE PARA TABLTES
+@media (max-width: 1024px){
+
+    .header{
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo-marca{
+        width: 220px;
+    }
+
+    .menu{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .banner-principal{
+        min-height: auto;
+    }
+
+    .banner{
+        height: auto;
+    }
+
+    .patrocinadores{
+        width: 90%;
+        bottom: 15px;
+    }
+
+    .contagem h1,
+    .proximos-jogos h1,
+    .grupos-da-copa h1,
+    .selecao h1{
+        font-size: 36px;
+    }
+
+    .contador-cards{
+        gap: 20px;
+    }
+
+    .contagem .card{
+        width: 190px;
+        height: 160px;
+    }
+
+    .jogos-container{
+        gap: 25px;
+    }
+
+    .card-jogo{
+        width: 320px;
+    }
+
+    .grupos-da-copa{
+        padding: 80px 30px;
+    }
+
+    .grupos-container{
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        padding: 0;
+    }
+
+    .grupo-card{
+        width: 100%;
+    }
+
+    .jogadores-container{
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+}
+
+// RESPONSAVIDADE PARA CELULARES (NORMAIS)!
+@media (max-width: 768px){
+
+    .header{
+        padding: 18px 15px;
+    }
+
+    .logo-marca{
+        width: 180px;
+        margin: 0;
+    }
+
+    .menu{
+        gap: 14px;
+    }
+
+    .menu p{
+        font-size: 14px;
+    }
+
+    .patrocinadores{
+        position: relative;
+        left: auto;
+        bottom: auto;
+        transform: none;
+        width: 90%;
+        margin: 20px auto;
+        display: block;
+    }
+
+    .contagem{
+        padding: 60px 15px;
+    }
+
+    .contagem h1,
+    .proximos-jogos h1,
+    .grupos-da-copa h1,
+    .selecao h1{
+        font-size: 30px;
+    }
+
+    .subtitulo-contagem{
+        font-size: 16px;
+    }
+
+    .contador-cards{
+        gap: 15px;
+        margin-top: 35px;
+    }
+
+    .contagem .card{
+        width: 145px;
+        height: 130px;
+        border-radius: 18px;
+    }
+
+    .contagem .card h1{
+        font-size: 42px;
+    }
+
+    .contagem .card p{
+        font-size: 15px;
+    }
+
+    .proximos-jogos{
+        padding: 40px 15px 60px;
+    }
+
+    .proximos-jogos h1{
+        margin: -40px -15px 35px;
+    }
+
+    .card-jogo{
+        width: 100%;
+        max-width: 360px;
+        min-height: auto;
+    }
+
+    .grupos-da-copa{
+        padding: 60px 15px;
+    }
+
+    .grupos-container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .grupo-card{
+        padding: 14px;
+        border-radius: 15px;
+    }
+
+    .grupo-card h2{
+        font-size: 17px;
+        padding: 10px;
+    }
+
+    .grupo-card li{
+        font-size: 13px;
+        padding: 9px;
+        min-height: 42px;
+        gap: 8px;
+    }
+
+    .grupo-card li img{
+        width: 24px;
+        height: 17px;
+    }
+
+    .selecao{
+        padding: 60px 15px;
+    }
+
+    .jogadores-container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px 15px;
+    }
+
+    .jogador-card{
+        width: 100%;
+        max-width: 170px;
+        padding: 14px 10px;
+    }
+
+    .jogador-card img{
+        width: 105px;
+        height: 105px;
+    }
+
+    .jogador-card h3{
+        font-size: 14px;
+    }
+
+    .jogador-card p{
+        font-size: 12px;
+    }
+}
+
+// RESPONSAVIDADE PARA CELULARES PEQUENOS!!
+@media (max-width: 480px){
+
+    .menu{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contagem h1,
+    .proximos-jogos h1,
+    .grupos-da-copa h1,
+    .selecao h1{
+        font-size: 25px;
+    }
+
+    .contador-cards{
+        flex-direction: column;
+    }
+
+    .contagem .card{
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .grupos-container{
+        grid-template-columns: 1fr;
+    }
+
+    .grupo-card{
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .jogadores-container{
+        grid-template-columns: 1fr;
+    }
+
+    .jogador-card{
+        max-width: 220px;
+        margin: 0 auto;
+    }
+}

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="./js/main.js"></script>
+    <title>Minha Copa</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+#btn-campeao{
+    background: linear-gradient(135deg,#009c3b,#ffdf00);
+    color:#002776;
+    border:none;
+    padding:18px 40px;
+    font-size:24px;
+    font-weight:bold;
+    border-radius:15px;
+    cursor:pointer;
+    box-shadow:0 6px 15px rgba(0,0,0,.3);
+}
+#btn-campeao:hover{transform:scale(1.05);}
+#mensagem{
+    margin-top:20px;
+    font-size:56px;
+    font-weight:900;
+    color:#ffdf00;
+    text-shadow:3px 3px 0 #009c3b, 6px 6px 0 #002776;
+}
+</style>
+
+</head>
+
+<body class="principal">
+
+    <header class="header">
+        <img class="logo-marca" src="./assests/img/logomarca.png" alt="Logomarca Minha Copa">
+
+        <div class="menu">
+            <p>Início</p>
+            <p>Jogos</p>
+            <p>Seleções</p>
+            <p>Galeria</p>
+            <p>Curiosidades</p>
+        </div>
+    </header>
+
+    <section class="banner-principal">
+        <img class="banner" src="./assests/img/banner.png" alt="Banner da Copa do Mundo">
+
+        <div class="area-patrocinadores">
+            <img class="patrocinadores" src="./assests/img/patrocinadores.png" alt="Patrocinadores">
+        </div>
+    </section>
+
+    <section class="contagem">
+        <h1>Acompanhe aqui quanto tempo falta para o primeiro jogo do Brasil</h1>
+
+        <p class="subtitulo-contagem">
+            Brasil x Marrocos • 13 de junho de 2026
+        </p>
+
+        <div class="contador-cards">
+            <div class="card">
+                <div class="card-body">
+                    <h1 id="dias">352</h1>
+                    <p>Dias</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h1 id="horas">12</h1>
+                    <p>Horas</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h1 id="minutos">45</h1>
+                    <p>Minutos</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h1 id="segundos">08</h1>
+                    <p>Segundos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="proximos-jogos">
+        <h1 class="jogos">Próximos Jogos</h1>
+
+        <div class="jogos-container">
+
+            <div class="card card-jogo">
+                <div class="card-header">1ª Rodada</div>
+
+                <div class="card-body">
+                    <h5 class="card-title">🇧🇷 Brasil x 🇲🇦 Marrocos</h5>
+
+                    <p class="card-text">
+                        <i class="bi bi-calendar-date"></i>
+                        13 de junho de 2026
+                    </p>
+
+                    <p class="card-text">
+                        <i class="bi bi-clock"></i>
+                        19h (horário de Brasília)
+                    </p>
+
+                    <p class="card-text">
+                        <i class="bi bi-pin-map-fill"></i>
+                        MetLife Stadium — Nova Iorque/Nova Jersey
+                    </p>
+
+                    <a href="#" class="btn btn-success">Ver Detalhes</a>
+                </div>
+            </div>
+
+            <div class="card card-jogo">
+                <div class="card-header">2ª Rodada</div>
+
+                <div class="card-body">
+                    <h5 class="card-title">🇧🇷 Brasil x 🇭🇹 Haiti</h5>
+
+                    <p class="card-text">
+                        <i class="bi bi-calendar-date"></i>
+                        19 de junho de 2026
+                    </p>
+
+                    <p class="card-text">
+                        <i class="bi bi-clock"></i>
+                        21h30 (horário de Brasília)
+                    </p>
+
+                    <p class="card-text">
+                        <i class="bi bi-pin-map-fill"></i>
+                        Lincoln Financial Field — Filadélfia
+                    </p>
+
+                    <a href="#" class="btn btn-success">Ver Detalhes</a>
+                </div>
+            </div>
+
+            <div class="card card-jogo">
+                <div class="card-header">3ª Rodada</div>
+
+                <div class="card-body">
+                    <h5 class="card-title">🇧🇷 Brasil x Escócia</h5>
+
+                    <p class="card-text">
+                        <i class="bi bi-calendar-date"></i>
+                        24 de junho de 2026
+                    </p>
+
+                    <p class="card-text">
+                        <i class="bi bi-clock"></i>
+                        19h (horário de Brasília)
+                    </p>
+
+                    <p class="card-text">
+                        <i class="bi bi-pin-map-fill"></i>
+                        Hard Rock Stadium — Miami
+                    </p>
+
+                    <a href="#" class="btn btn-success">Ver Detalhes</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="grupos-da-copa">
+    <h1>Grupos da Copa</h1>
+
+    <div class="grupos-container">
+
+        <!-- GRUPO A -->
+        <div class="grupo-card">
+            <h2>Grupo A</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/mx.png" alt=""><span>México</span></li>
+                <li><img src="https://flagcdn.com/w40/za.png" alt=""><span>África do Sul</span></li>
+                <li><img src="https://flagcdn.com/w40/kr.png" alt=""><span>Coreia do Sul</span></li>
+                <li><img src="https://flagcdn.com/w40/cz.png" alt=""><span>República Tcheca</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO B -->
+        <div class="grupo-card">
+            <h2>Grupo B</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/ca.png" alt=""><span>Canadá</span></li>
+                <li><img src="https://flagcdn.com/w40/ba.png" alt=""><span>Bósnia e Herzegovina</span></li>
+                <li><img src="https://flagcdn.com/w40/qa.png" alt=""><span>Catar</span></li>
+                <li><img src="https://flagcdn.com/w40/ch.png" alt=""><span>Suíça</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO C -->
+        <div class="grupo-card">
+            <h2>Grupo C</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/br.png" alt=""><span>Brasil</span></li>
+                <li><img src="https://flagcdn.com/w40/ma.png" alt=""><span>Marrocos</span></li>
+                <li><img src="https://flagcdn.com/w40/ht.png" alt=""><span>Haiti</span></li>
+                <li><img src="https://flagcdn.com/w40/gb-sct.png" alt=""><span>Escócia</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO D -->
+        <div class="grupo-card">
+            <h2>Grupo D</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/us.png" alt=""><span>Estados Unidos</span></li>
+                <li><img src="https://flagcdn.com/w40/py.png" alt=""><span>Paraguai</span></li>
+                <li><img src="https://flagcdn.com/w40/au.png" alt=""><span>Austrália</span></li>
+                <li><img src="https://flagcdn.com/w40/xk.png" alt=""><span>Kosovo</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO E -->
+        <div class="grupo-card">
+            <h2>Grupo E</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/de.png" alt=""><span>Alemanha</span></li>
+                <li><img src="https://flagcdn.com/w40/cw.png" alt=""><span>Curaçao</span></li>
+                <li><img src="https://flagcdn.com/w40/ci.png" alt=""><span>Costa do Marfim</span></li>
+                <li><img src="https://flagcdn.com/w40/ec.png" alt=""><span>Equador</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO F -->
+        <div class="grupo-card">
+            <h2>Grupo F</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/nl.png" alt=""><span>Holanda</span></li>
+                <li><img src="https://flagcdn.com/w40/jp.png" alt=""><span>Japão</span></li>
+                <li><img src="https://flagcdn.com/w40/pl.png" alt=""><span>Polônia</span></li>
+                <li><img src="https://flagcdn.com/w40/tn.png" alt=""><span>Tunísia</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO G -->
+        <div class="grupo-card">
+            <h2>Grupo G</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/be.png" alt=""><span>Bélgica</span></li>
+                <li><img src="https://flagcdn.com/w40/eg.png" alt=""><span>Egito</span></li>
+                <li><img src="https://flagcdn.com/w40/ir.png" alt=""><span>Irã</span></li>
+                <li><img src="https://flagcdn.com/w40/nz.png" alt=""><span>Nova Zelândia</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO H -->
+        <div class="grupo-card">
+            <h2>Grupo H</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/es.png" alt=""><span>Espanha</span></li>
+                <li><img src="https://flagcdn.com/w40/cv.png" alt=""><span>Cabo Verde</span></li>
+                <li><img src="https://flagcdn.com/w40/sa.png" alt=""><span>Arábia Saudita</span></li>
+                <li><img src="https://flagcdn.com/w40/uy.png" alt=""><span>Uruguai</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO I -->
+        <div class="grupo-card">
+            <h2>Grupo I</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/fr.png" alt=""><span>França</span></li>
+                <li><img src="https://flagcdn.com/w40/sn.png" alt=""><span>Senegal</span></li>
+                <li><img src="https://flagcdn.com/w40/iq.png" alt=""><span>Iraque</span></li>
+                <li><img src="https://flagcdn.com/w40/no.png" alt=""><span>Noruega</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO J -->
+        <div class="grupo-card">
+            <h2>Grupo J</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/ar.png" alt=""><span>Argentina</span></li>
+                <li><img src="https://flagcdn.com/w40/dz.png" alt=""><span>Argélia</span></li>
+                <li><img src="https://flagcdn.com/w40/at.png" alt=""><span>Áustria</span></li>
+                <li><img src="https://flagcdn.com/w40/jo.png" alt=""><span>Jordânia</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO K -->
+        <div class="grupo-card">
+            <h2>Grupo K</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/pt.png" alt=""><span>Portugal</span></li>
+                <li><img src="https://flagcdn.com/w40/jm.png" alt=""><span>Jamaica</span></li>
+                <li><img src="https://flagcdn.com/w40/uz.png" alt=""><span>Uzbequistão</span></li>
+                <li><img src="https://flagcdn.com/w40/co.png" alt=""><span>Colômbia</span></li>
+            </ul>
+        </div>
+
+        <!-- GRUPO L -->
+        <div class="grupo-card">
+            <h2>Grupo L</h2>
+            <ul>
+                <li><img src="https://flagcdn.com/w40/gb-eng.png" alt=""><span>Inglaterra</span></li>
+                <li><img src="https://flagcdn.com/w40/hr.png" alt=""><span>Croácia</span></li>
+                <li><img src="https://flagcdn.com/w40/gh.png" alt=""><span>Gana</span></li>
+                <li><img src="https://flagcdn.com/w40/pa.png" alt=""><span>Panamá</span></li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+    <section class="selecao">
+        <h1>Seleção Brasileira</h1>
+
+        <div class="jogadores-container">
+
+            <div class="jogador-card">
+                <img src="./assests/img/goleiro.webp" alt="Alisson">
+                <h3>Alisson</h3>
+                <p>Goleiro</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/goleiro2.png" alt="Ederson">
+                <h3>Ederson</h3>
+                <p>Goleiro</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/goleiro3.png" alt="Weverton">
+                <h3>Weverton</h3>
+                <p>Goleiro</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/marquinhos.jpg" alt="Marquinhos">
+                <h3>Marquinhos</h3>
+                <p>Zagueiro</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/gabriel.webp" alt="Gabriel Magalhães">
+                <h3>Gabriel Magalhães</h3>
+                <p>Zagueiro</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/casemiro.png" alt="Casemiro">
+                <h3>Casemiro</h3>
+                <p>Volante</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/brunoG.png" alt="Bruno Guimarães">
+                <h3>Bruno Guimarães</h3>
+                <p>Meio-Campo</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/ney.webp" alt="Neymar">
+                <h3>Neymar</h3>
+                <p>Atacante</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/vini.jpg" alt="Vinícius Júnior">
+                <h3>Vinícius Júnior</h3>
+                <p>Atacante</p>
+            </div>
+
+            <div class="jogador-card">
+                <img src="./assests/img/raphinha.png" alt="Raphinha">
+                <h3>Raphinha</h3>
+                <p>Atacante</p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+<section style="text-align:center; margin:20px;">
+    <button id="btn-campeao">Clique aqui</button>
+    <p id="mensagem"></p>
+</section>
+
+</body>
+</html>
